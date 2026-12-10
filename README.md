@@ -1,5 +1,3 @@
-# ELEC5620 — shared development foundation
-
 **Team integration:** all published contributor branches as of 28 October 2026
 are integrated into `main` through PR #2; PR #3 adds UC-M1-02 stock lookup.
 PR #4 connects budget, availability, profit and restocking modules to the shared
